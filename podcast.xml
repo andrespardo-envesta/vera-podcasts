@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Historia y Conocimiento con Vera Roman</title>
     <link>https://andrespardo-envesta.github.io/vera-podcasts</link>
-    <atom:link href="https://andrespardo-envesta.github.io/vera-podcasts/podcast.xml" rel="self" type="application/rss+xml" />
+    <ns0:link href="https://andrespardo-envesta.github.io/vera-podcasts/podcast.xml" rel="self" type="application/rss+xml" />
     <language>es</language>
     <description>Podcasts privados generados a medida para Andres Pardo.</description>
-    <itunes:author>Vera Roman</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:category text="History" />
-    <itunes:image href="https://andrespardo-envesta.github.io/vera-podcasts/cover.jpg" />
-    <itunes:owner>
-      <itunes:name>Andres Pardo</itunes:name>
-      <itunes:email>andrespardo@envesta.co</itunes:email>
-    </itunes:owner>
+    <ns1:author>Vera Roman</ns1:author>
+    <ns1:explicit>false</ns1:explicit>
+    <ns1:category text="History" />
+    <ns1:image href="https://andrespardo-envesta.github.io/vera-podcasts/cover.jpg" />
+    <ns1:owner>
+      <ns1:name>Andres Pardo</ns1:name>
+      <ns1:email>andrespardo@envesta.co</ns1:email>
+    </ns1:owner>
     <item>
       <title>Episodio 0: Bienvenida de Vera, Elena y Tomas</title>
       <description>Episodio piloto generado por Vera Roman.</description>
@@ -21,5 +21,5 @@
       <guid>https://andrespardo-envesta.github.io/vera-podcasts/20261126_episodio_cero.mp3</guid>
       <enclosure url="https://andrespardo-envesta.github.io/vera-podcasts/20261126_episodio_cero.mp3" length="150000" type="audio/mpeg" />
     </item>
-  <item><title>Historia de los Balcanes: de la antiguedad a hoy</title><description>Episodio generado por Vera Román: Historia de los Balcanes: de la antiguedad a hoy</description><pubDate>Fri, 27 Nov 2026 00:36:28 +0000</pubDate><guid>https://andrespardo-envesta.github.io/vera-podcasts/20261126_historia_balcanes.mp3</guid><enclosure url="https://andrespardo-envesta.github.io/vera-podcasts/20261126_historia_balcanes.mp3" length="28862424" type="audio/mpeg" /></item><item><title>Operación Garibaldi: la captura de Eichmann (Mossad y Shin Bet)</title><description>Episodio generado por Vera Román: Operación Garibaldi: la captura de Eichmann (Mossad y Shin Bet)</description><pubDate>Thu, 10 Dec 2026 03:18:52 +0000</pubDate><guid>https://andrespardo-envesta.github.io/vera-podcasts/20261209_operacion-garibaldi-eichmann.mp3</guid><enclosure url="https://andrespardo-envesta.github.io/vera-podcasts/20261209_operacion-garibaldi-eichmann.mp3" length="20354447" type="audio/mpeg" /></item></channel>
+  <item><title>Historia de los Balcanes: de la antiguedad a hoy</title><description>Episodio generado por Vera Román: Historia de los Balcanes: de la antiguedad a hoy</description><pubDate>Fri, 27 Nov 2026 00:36:28 +0000</pubDate><guid>https://andrespardo-envesta.github.io/vera-podcasts/20261126_historia_balcanes.mp3</guid><enclosure url="https://andrespardo-envesta.github.io/vera-podcasts/20261126_historia_balcanes.mp3" length="28862424" type="audio/mpeg" /></item><item><title>Operación Garibaldi: la captura de Eichmann (Mossad y Shin Bet)</title><description>Episodio generado por Vera Román: Operación Garibaldi: la captura de Eichmann (Mossad y Shin Bet)</description><pubDate>Thu, 10 Dec 2026 03:18:52 +0000</pubDate><guid>https://andrespardo-envesta.github.io/vera-podcasts/20261209_operacion-garibaldi-eichmann.mp3</guid><enclosure url="https://andrespardo-envesta.github.io/vera-podcasts/20261209_operacion-garibaldi-eichmann.mp3" length="20354447" type="audio/mpeg" /></item><item><title>Operación Jaque: 22 minutos sin un disparo</title><description>Episodio generado por Vera Román: Operación Jaque: 22 minutos sin un disparo</description><pubDate>Fri, 11 Dec 2026 04:37:05 +0000</pubDate><guid>https://github.io/vera-podcasts/20261210_operacion-jaque.mp3</guid><enclosure url="https://github.io/vera-podcasts/20261210_operacion-jaque.mp3" length="56109184" type="audio/mpeg" /></item></channel>
 </rss>
